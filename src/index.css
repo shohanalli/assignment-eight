@@ -1,0 +1,7 @@
+.nav-design a{
+    margin-left: 1rem;
+}
+.nav-design a.active{
+    color: #632EE3;
+    border-bottom: 1px solid #632EE3;
+}
