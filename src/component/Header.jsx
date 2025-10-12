@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, NavLink } from 'react-router';
-import logo from '../assets/logo.png'
+import logo from '../assets/logo.png';
 import { Github } from 'lucide-react';
 const Header = () => {
     return (
@@ -35,10 +35,9 @@ const Header = () => {
   </div>
   <div className="navbar-end ">
     <div className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] flex px-6 py-2 text-amber-50 rounded-md'>
-            <Github />
-    <Link>Button</Link>
+    <Github />
+    <Link to="https://github.com/shohanalli/assignment-eight.git">Button</Link>
     </div>
-
   </div>
 </div>
         </div>

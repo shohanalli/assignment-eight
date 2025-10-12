@@ -48,7 +48,7 @@ const HeroSection = () => {
       <div className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white lg:py-12 py-8">
         <div className=" w-[95%] lg:w-[70%] mx-auto text-center">
             <h2 className="text-2 md:text-4xl font-semibold">Trusted by Millions, Built for You</h2>
-            <div className="flex  justify-center pt-10">
+            <div className="md:flex  justify-center pt-10">
                 <div className="space-y-2 mr-8">
                     <p className="text-base">Total Downloads</p>
                     <h3 className="text-3xl lg:text-5xl font-bold">29.6M</h3>

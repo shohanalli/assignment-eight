@@ -1,0 +1,363 @@
+[
+  {
+    "image": "https://i.ibb.co.com/fVvprw4c/Screenshot-14.png",
+    "title": "SocialX",
+    "companyName": "TechNova Ltd",
+    "id": 1,
+    "description": "SocialX is a modern social networking platform designed to bring people together based on shared interests, hobbies, and communities. It offers interactive features including group discussions, event creation, personalized feeds, and real-time notifications. Users can follow friends, discover trending topics, share updates, and engage in meaningful conversations. SocialX focuses on building a safe and inclusive online environment, with privacy controls and content moderation tools. The platform also integrates multimedia sharing, such as photos, videos, and live streaming, enabling users to express themselves creatively. SocialX is ideal for individuals looking to expand their social network, join niche communities, and stay updated with the latest trends in their areas of interest. It prioritizes user experience and ensures seamless interaction across mobile and web applications.",
+    "size": 54,
+    "reviews": 24500,
+    "ratingAvg": 4.6,
+    "downloads": 12 ,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 14800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/s96wLq7y/Screenshot-15.png",
+    "title": "FitLife",
+    "companyName": "Wellness Corp",
+    "id": 2,
+    "description": "FitLife is a comprehensive fitness and wellness app that helps users track their workouts, monitor health metrics, and achieve fitness goals. It provides personalized training plans, nutrition guidance, and progress tracking tools. Users can log exercises, set reminders, and visualize their growth over time with detailed analytics. The app also offers challenges, virtual coaching, and community engagement to keep motivation high. FitLife supports integration with wearables and smart devices, making it easy to sync data from different sources. It aims to promote a balanced lifestyle by combining exercise, diet, and wellness insights. With an intuitive interface, interactive charts, and motivational tips, FitLife is suitable for beginners, enthusiasts, and professional athletes who want to improve their overall health and maintain consistency in their fitness journey.",
+    "size": 68,
+    "reviews": 32700,
+    "ratingAvg": 4.8,
+    "downloads": 25,
+    "ratings": [
+      { "name": "1 star", "count": 1100 },
+      { "name": "2 star", "count": 1400 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 6700 },
+      { "name": "5 star", "count": 20400 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/q3Np8R0Y/Screenshot-16.png",
+    "title": "FoodHub",
+    "companyName": "UrbanEats",
+    "id": 3,
+    "description": "FoodHub is your ultimate food delivery companion, allowing users to browse menus from a wide range of local and international restaurants. It offers real-time order tracking, personalized recommendations, and seamless payment options. Users can schedule deliveries, customize meals, and access exclusive deals and discounts. FoodHub prioritizes convenience and speed, ensuring meals arrive hot and fresh. With user reviews, ratings, and detailed restaurant information, it helps make informed dining decisions. The app also features a loyalty program, supporting frequent users with rewards and offers. FoodHub’s intuitive design, smooth navigation, and robust support system make it a preferred choice for food enthusiasts who seek quick, reliable, and delightful dining experiences at home or work. It caters to diverse tastes and ensures a hassle-free ordering process.",
+    "size": 92,
+    "reviews": 41000,
+    "ratingAvg": 4.4,
+    "downloads": 5,
+    "ratings": [
+      { "name": "1 star", "count": 2300 },
+      { "name": "2 star", "count": 1900 },
+      { "name": "3 star", "count": 5600 },
+      { "name": "4 star", "count": 10300 },
+      { "name": "5 star", "count": 20800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/MDwJcCwQ/Screenshot-20.png",
+    "title": "Travelo",
+    "companyName": "WanderTech",
+    "id": 4,
+    "description": "Travelo is a comprehensive travel planning and booking app designed to simplify the way users explore destinations worldwide. It offers a wide range of features including trip planning, hotel and flight bookings, destination guides, and travel itineraries. Users can discover attractions, restaurants, and experiences, view ratings and reviews, and manage their entire journey in one place. Travelo also provides personalized recommendations based on user preferences, seasonal trends, and budget constraints. Its intuitive interface allows seamless navigation, while integration with maps, calendars, and notifications ensures travelers stay organized. Travelo emphasizes convenience, reliability, and safety, making it ideal for solo travelers, families, and adventure seekers looking to plan memorable trips efficiently. It also includes travel tips, alerts, and real-time updates to enhance the overall travel experience.",
+    "size": 80,
+    "reviews": 21200,
+    "ratingAvg": 4.7,
+    "downloads": 12,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 5600 },
+      { "name": "5 star", "count": 11600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/V0k8T2kr/Screenshot-19.png",
+    "title": "Shopora",
+    "companyName": "Marketly Inc",
+    "id": 5,
+    "description": "Shopora is a versatile e-commerce platform that brings fashion, electronics, and daily essentials into one convenient app. Users can explore a wide selection of products, compare prices, read reviews, and make secure purchases. The app features personalized recommendations, flash sales, and exclusive deals to enhance shopping experiences. With real-time order tracking, flexible payment options, and easy returns, Shopora ensures a seamless shopping journey. It also provides curated collections, trending items, and seasonal offers, keeping users updated with the latest products. Shopora’s user-friendly interface, smart search features, and push notifications make discovering and buying products efficient and enjoyable. It aims to simplify online shopping while offering reliability, security, and convenience for everyday needs, helping users save time and enjoy hassle-free purchases from the comfort of their homes.",
+    "size": 102,
+    "reviews": 58200,
+    "ratingAvg": 4.3,
+    "downloads": 64,
+    "ratings": [
+      { "name": "1 star", "count": 4800 },
+      { "name": "2 star", "count": 3200 },
+      { "name": "3 star", "count": 7200 },
+      { "name": "4 star", "count": 13800 },
+      { "name": "5 star", "count": 29100 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/RTdTLZ5z/Screenshot-26.png",
+    "title": "Musicfy",
+    "companyName": "WaveTune",
+    "id": 6,
+    "description": "Musicfy is a premium music streaming platform that allows users to discover, listen, and share millions of songs and podcasts. It features curated playlists, personalized recommendations, and mood-based mixes for every occasion. Users can create and share playlists, follow favorite artists, and explore new releases effortlessly. Musicfy supports offline listening, high-quality audio streaming, and cross-device synchronization, ensuring uninterrupted access to music anytime, anywhere. The platform also provides podcast subscriptions, live radio, and exclusive content for enthusiasts. Musicfy focuses on a seamless user experience with an intuitive interface and smart search functionality. Whether you’re an avid listener, casual music lover, or aspiring creator, Musicfy helps you explore diverse genres, stay updated with trends, and enjoy a rich audio experience while connecting with a community of like-minded music fans worldwide.",
+    "size": 85,
+    "reviews": 48000,
+    "ratingAvg": 4.9,
+    "downloads": 72,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1400 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 35400 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/GyJr5Kt/Screenshot-29.png",
+    "title": "MediCare",
+    "companyName": "HealthEase",
+    "id": 7,
+    "description": "MediCare is an all-in-one health management app designed to simplify healthcare access and monitoring. Users can book doctor appointments, order medicines, and track their medical reports with ease. The app provides reminders for medication, follow-ups, and vaccinations, ensuring users stay on top of their health routines. MediCare offers telemedicine consultations, health tips, and alerts for upcoming health checks. With secure data storage and privacy-focused features, users can safely manage personal health information. The app integrates wearable devices and lab report tracking to provide comprehensive insights. MediCare’s intuitive design and seamless navigation make healthcare management convenient for individuals and families. It aims to empower users to take proactive steps in maintaining their health, enhancing well-being, and connecting with trusted medical professionals for informed and timely care.",
+    "size": 73,
+    "reviews": 19500,
+    "ratingAvg": 4.5,
+    "downloads": 98,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 11300 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/chLs6sgW/Screenshot-30.png",
+    "title": "GameOn",
+    "companyName": "PixelPlay Studios",
+    "id": 8,
+    "description": "GameOn is an engaging gaming platform offering hundreds of casual, strategy, and competitive games for all ages. Users can compete with friends, join online tournaments, and track their achievements. The app features multiplayer gameplay, leaderboards, and real-time matchmaking, ensuring an interactive and exciting experience. GameOn supports cross-platform play, allowing seamless gaming across devices. With regular updates, new game releases, and seasonal events, users remain challenged and entertained. The platform also provides social features like chat, team formation, and community forums. GameOn’s intuitive interface and optimized performance create smooth gameplay, even for graphic-intensive titles. It caters to casual gamers seeking fun and professional players aiming for competition. By combining entertainment, skill-building, and social interaction, GameOn delivers a rich and dynamic gaming experience, keeping users immersed in the world of interactive digital games.",
+    "size": 140,
+    "reviews": 86000,
+    "ratingAvg": 4.2,
+    "downloads": 10,
+    "ratings": [
+      { "name": "1 star", "count": 7400 },
+      { "name": "2 star", "count": 5400 },
+      { "name": "3 star", "count": 12500 },
+      { "name": "4 star", "count": 24800 },
+      { "name": "5 star", "count": 35900 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/jvTX7dSr/Screenshot-31.png",
+    "title": "Learnly",
+    "companyName": "EduTech Co",
+    "id": 9,
+    "description": "Learnly is an educational platform providing interactive courses, quizzes, and learning paths for students of all ages. It offers a wide range of subjects and skill levels, from basic learning to advanced professional courses. Users can track progress, earn badges, and participate in challenges to enhance engagement. Learnly features multimedia lessons, live sessions, and self-paced modules to accommodate different learning styles. The app also integrates personalized recommendations, performance analytics, and goal-setting tools to boost learning efficiency. With collaboration features, students can engage in discussions, group projects, and peer feedback. Learnly aims to make learning fun, accessible, and effective, fostering curiosity, critical thinking, and skill development. Its intuitive interface, progress tracking, and interactive content ensure a seamless learning experience for individuals, schools, and lifelong learners seeking knowledge and growth opportunities.",
+    "size": 66,
+    "reviews": 37700,
+    "ratingAvg": 4.8,
+    "downloads": 28,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2700 },
+      { "name": "4 star", "count": 6900 },
+      { "name": "5 star", "count": 25800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/7x2v3gHZ/Screenshot-32.png",
+    "title": "ChatLoop",
+    "companyName": "ComNet",
+    "id": 10,
+    "description": "ChatLoop is a secure messaging app offering fast and reliable communication with friends, family, and colleagues. It features instant messaging, video calls, voice messages, and group chat capabilities. Users can share files, media, and locations with end-to-end encryption ensuring privacy and security. ChatLoop supports real-time notifications, message reactions, and customizable chat themes for personalized experiences. The app also provides cloud backup, multi-device sync, and offline message storage to keep conversations accessible anytime. With advanced moderation tools, users can block, report, and manage contacts efficiently. ChatLoop emphasizes speed, safety, and usability, making it ideal for casual conversations, professional collaboration, or staying connected with communities. It creates a seamless communication experience that balances privacy, functionality, and social interaction across multiple devices and platforms.",
+    "size": 59,
+    "reviews": 45200,
+    "ratingAvg": 4.6,
+    "downloads": 83,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 2600 },
+      { "name": "3 star", "count": 4800 },
+      { "name": "4 star", "count": 9600 },
+      { "name": "5 star", "count": 26200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/KcWD7hdY/Screenshot-33.png",
+    "title": "FinanceGo",
+    "companyName": "SmartLedger",
+    "id": 11,
+    "description": "FinanceGo is a smart financial management app designed to simplify budgeting, expense tracking, and investment planning. Users can monitor spending, categorize transactions, and visualize cash flow with intuitive charts and analytics. The app offers savings goals, bill reminders, and personalized financial tips to promote responsible money management. FinanceGo also supports investment tracking, portfolio monitoring, and risk analysis to empower informed decisions. It integrates with banks, digital wallets, and financial services, providing a comprehensive overview of personal finances. Users can secure sensitive information with encryption and authentication features. FinanceGo is suitable for individuals, families, and small businesses aiming to optimize finances, save for goals, and improve financial literacy. Its user-friendly interface and actionable insights help users take control of their money efficiently and make smarter financial choices every day.",
+    "size": 45,
+    "reviews": 21200,
+    "ratingAvg": 4.7,
+    "downloads": 15,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2200 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 12500 }
+    ]
+  },
+   {
+    "image": "https://i.ibb.co.com/G4xg5SLw/Screenshot-42.png",
+    "title": "Readora",
+    "companyName": "BookVerse",
+    "id": 12,
+    "description": "Readora is a versatile reading app that allows users to enjoy e-books, audiobooks, and explore trending authors all in one place. It features a vast library across genres, personalized recommendations, and curated reading lists. Users can highlight text, take notes, and track reading progress. Readora supports offline reading, synchronized bookmarks across devices, and customizable font settings for an optimized experience. It also provides access to book reviews, ratings, and community discussions, enabling readers to engage with like-minded book lovers. With author interviews, exclusive releases, and interactive storytelling features, Readora enhances the reading journey. The app’s intuitive interface ensures seamless navigation and discovery of new titles, catering to casual readers, students, and literature enthusiasts. It promotes a love for reading by offering both entertainment and educational content conveniently on mobile devices.",
+    "size": 84,
+    "reviews": 30100,
+    "ratingAvg": 4.8,
+    "downloads": 24,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 20500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Q7nXMtn0/Screenshot-41.png",
+    "title": "TaskPro",
+    "companyName": "Productive Labs",
+    "id": 13,
+    "description": "TaskPro is a productivity app designed to help users manage tasks, reminders, and daily schedules efficiently. It features smart to-do lists, recurring tasks, and priority categorization to streamline workflow. Users can set deadlines, receive notifications, and track task completion rates through insightful analytics. TaskPro also offers collaboration tools, allowing team members to share projects, assign tasks, and monitor progress. The app supports calendar integration, cloud synchronization, and offline access for flexibility. With customizable themes, intuitive navigation, and gamified elements like achievement badges, TaskPro motivates users to stay organized and achieve goals. Suitable for students, professionals, and teams, TaskPro combines task management, productivity tracking, and collaboration in one platform, helping users optimize their time, reduce stress, and improve efficiency in both personal and professional life.",
+    "size": 38,
+    "reviews": 16200,
+    "ratingAvg": 4.9,
+    "downloads": 82,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3700 },
+      { "name": "5 star", "count": 10400 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/s04m95v/Screenshot-40.png",
+    "title": "PhotoArt",
+    "companyName": "Creative Pixel",
+    "id": 14,
+    "description": "PhotoArt is a professional photo editing app offering a wide range of tools to enhance and transform images. Users can apply filters, adjust colors, remove backgrounds, and utilize AI-powered enhancements to achieve stunning results. The app supports layers, cropping, resizing, and advanced retouching features, suitable for both beginners and professional photographers. PhotoArt also provides templates for social media posts, collages, and creative projects. Users can export images in high resolution, share directly to platforms, and save projects for future editing. With tutorials, tips, and user-friendly interface, PhotoArt simplifies complex editing processes, making creativity accessible. It is ideal for hobbyists, influencers, and professionals seeking a versatile app to express artistic vision, improve photo quality, and produce visually appealing content efficiently on mobile devices.",
+    "size": 120,
+    "reviews": 28700,
+    "ratingAvg": 4.5,
+    "downloads": 26,
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 3300 },
+      { "name": "4 star", "count": 7400 },
+      { "name": "5 star", "count": 14700 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/5h9G6wGT/Screenshot-39.png",
+    "title": "RideGo",
+    "companyName": "MoveFast Ltd",
+    "id": 15,
+    "description": "RideGo is a reliable transportation app designed for booking taxis, bikes, and rental vehicles quickly and safely. It offers real-time vehicle tracking, fare estimates, and multiple payment options for convenience. Users can schedule rides, share trip details, and rate drivers to maintain quality service. RideGo provides route optimization, safety alerts, and customer support to enhance travel experience. The app also includes loyalty programs, promotional discounts, and notifications for service updates. Its intuitive interface and responsive design allow users to access services efficiently, whether commuting daily or traveling to new destinations. RideGo emphasizes safety, reliability, and affordability, making it suitable for individuals, families, and business commuters seeking a seamless ride-hailing solution with consistent service standards and real-time assistance.",
+    "size": 77,
+    "reviews": 51400,
+    "ratingAvg": 4.4,
+    "downloads": 67,
+    "ratings": [
+      { "name": "1 star", "count": 4100 },
+      { "name": "2 star", "count": 2700 },
+      { "name": "3 star", "count": 6200 },
+      { "name": "4 star", "count": 13000 },
+      { "name": "5 star", "count": 25400 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/MxSwYbn7/Screenshot-38.png",
+    "title": "CineMax",
+    "companyName": "Streamly",
+    "id": 16,
+    "description": "CineMax is a streaming platform that offers movies, web series, and TV shows in ultra-HD quality. Users can browse extensive collections across genres, create watchlists, and download content for offline viewing. The app provides personalized recommendations, trending charts, and new release alerts. CineMax supports multiple profiles, parental controls, and subtitle options for an optimized viewing experience. Users can rate, review, and share their favorite titles with friends. The app’s adaptive streaming ensures minimal buffering and high-quality playback. CineMax also hosts live events, behind-the-scenes content, and special screenings to enhance engagement. Designed for entertainment enthusiasts, CineMax combines convenience, variety, and superior performance, making it a go-to platform for immersive viewing and on-demand access to a vast library of films and series anytime, anywhere.",
+    "size": 110,
+    "reviews": 75200,
+    "ratingAvg": 4.6,
+    "downloads": 98,
+    "ratings": [
+      { "name": "1 star", "count": 5300 },
+      { "name": "2 star", "count": 4800 },
+      { "name": "3 star", "count": 8700 },
+      { "name": "4 star", "count": 18200 },
+      { "name": "5 star", "count": 38200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/NdWy3HFx/Screenshot-37.png",
+    "title": "Weatherio",
+    "companyName": "SkyNet Apps",
+    "id": 17,
+    "description": "Weatherio is a comprehensive weather app that delivers accurate forecasts, live radar maps, and severe weather alerts. Users can track hourly, daily, and weekly weather conditions, temperature, humidity, wind speed, and precipitation levels. The app provides real-time notifications for storms, floods, and extreme weather events. Weatherio also includes interactive radar, satellite imagery, and customizable locations for multiple cities. Its intuitive design allows quick access to weather data, while seasonal insights and historical trends help users plan ahead. Weatherio aims to support outdoor activities, travel planning, and daily routines by providing reliable weather information. It combines precision, usability, and visual clarity to ensure users stay informed and safe, making it a trusted companion for weather monitoring and environmental awareness.",
+    "size": 52,
+    "reviews": 18600,
+    "ratingAvg": 4.3,
+    "downloads": 15,
+    "ratings": [
+      { "name": "1 star", "count": 1300 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 9800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/M5WQJB49/Screenshot-36.png",
+    "title": "ShopLocal",
+    "companyName": "CityMart",
+    "id": 18,
+    "description": "ShopLocal is a shopping app that connects users with nearby stores, deals, and products, offering instant delivery options. Users can browse local inventories, compare prices, and discover promotions within their area. The app supports online ordering, real-time delivery tracking, and secure payment gateways. ShopLocal features personalized recommendations based on location and preferences, enabling users to find relevant products quickly. Users can also read store reviews, share favorite shops, and access seasonal discounts. The app promotes supporting local businesses while providing convenience and speed. With its user-friendly interface, quick search options, and location-based services, ShopLocal creates a seamless shopping experience for users who want to discover products nearby, enjoy fast delivery, and stay connected with their local retail ecosystem.",
+    "size": 95,
+    "reviews": 22900,
+    "ratingAvg": 4.5,
+    "downloads": 20,
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 1600 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 5900 },
+      { "name": "5 star", "count": 11600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/dshj1tQC/Screenshot-35.png",
+    "title": "Evently",
+    "companyName": "LiveConnect",
+    "id": 19,
+    "description": "Evently is an event discovery and ticket booking app that allows users to find concerts, sports, and local events in their city. It provides detailed event information, schedules, and seat selection for a seamless booking experience. Users can explore categories, follow favorite artists, and receive notifications about upcoming events. Evently offers secure payment options, digital ticket storage, and calendar integration for convenience. It also includes event recommendations based on preferences, social sharing options, and community reviews. The app aims to simplify planning and attending events, making it easy to stay informed and participate in local entertainment and activities. With intuitive navigation and real-time updates, Evently enhances the experience of discovering, booking, and enjoying events effortlessly.",
+    "size": 63,
+    "reviews": 17800,
+    "ratingAvg": 4.6,
+    "downloads": 13,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2200 },
+      { "name": "4 star", "count": 4300 },
+      { "name": "5 star", "count": 11100 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/27zq4BKQ/Screenshot-34.png",
+    "title": "HomeEase",
+    "companyName": "ComfortTech",
+    "id": 20,
+    "description": "HomeEase is a smart home management app that allows users to control lighting, AC, security systems, and other connected devices effortlessly. It features device scheduling, automation, and remote control to create a comfortable living environment. Users can monitor energy usage, receive alerts for unusual activity, and integrate with voice assistants for hands-free operation. HomeEase supports multiple user profiles, ensuring convenient access for family members. The app also provides customization options, scene creation, and real-time notifications for enhanced home safety and convenience. With an intuitive interface and seamless connectivity, HomeEase simplifies home automation, helping users save energy, improve security, and enjoy a connected lifestyle. It is ideal for tech-savvy homeowners seeking smart solutions for modern living.",
+    "size": 70,
+    "reviews": 21100,
+    "ratingAvg": 4.7,
+    "downloads": 17,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 12600 }
+    ]
+  }
+]
+
